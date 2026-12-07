@@ -1379,6 +1379,7 @@ module video_signal_features (input wire nC3, input wire nC4, input wire nC5, in
 	ula_nor g131 (.a(w69), .b(w68), .x(nHBlank) );
 	ula_nor3 g133 (.a(nC8), .b(nC7), .c(w103), .x(w68) );
 
+	// GD
 	ula_nor g119 (.a(nSync), .b(w21), .x(w20) );
 	ula_nor g120 (.a(nSync), .b(V0), .x(w21) );
 	ula_nor g150 (.a(w21), .b(Timing), .x(w22) );
