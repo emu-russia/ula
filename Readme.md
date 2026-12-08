@@ -78,3 +78,4 @@ ANSI-символы NOT/AND/NAND/OR/NOR, связи — ортогональны
 
 - Названия сигналов из реверса Chris Smith: http://www.zxdesign.info/schematics.shtml
 - Display for a computer by Richard Francis Altwasser: https://patents.google.com/patent/EP0107687B1
+- Ferranty Archives (!): https://zx-pk.ru/threads/36801-dokumenty-po-ula.html , https://docs.google.com/spreadsheets/d/1_6S9HtXdFBRyo7NQ52pcOQgZlP1N_M-T
